@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "time-label"
+version = "0.0.0"
+description = "A tiny utility providing time duration constants in seconds and milliseconds."
+readme = "README.md"
+requires-python = ">=3.8"
+license-files = ["LICEN[CS]E*"]
+authors = [
+  { name = "Alireza Tabatabaeian", email = "alireza.tabatabaeian@gmail.com" }
+]
+keywords = ["time", "constants", "duration", "utility"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+dependencies = [
+]
+
+[project.urls]
+Homepage = "https://github.com/Alireza-Tabatabaeian/python-time-label"
+Issues = "https://github.com/Alireza-Tabatabaeian/python-time-label/issues"
